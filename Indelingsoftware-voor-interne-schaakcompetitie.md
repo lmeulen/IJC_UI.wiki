@@ -28,14 +28,13 @@ De data is opgedeeld in 4 delen:
 ### Afwijkingen
 Helaas loopt er wel eens wat anders. Hieronder is voor een aantal van deze situaties beschreven hoe te handelen. Zodra er éénmaal wedstrijdschema's zijn gemaakt, moet altijd de mode automatisch op UIT staan.
 
-### Speler te laat aanwezig (speelt in eigen groep)
-
+#### Speler te laat aanwezig (speelt in eigen groep)
 - Meld de speler aanwezig in de linker tabel.
 - Druk op '1a. Maak wedstrijdgroep'. De getoonde wedstrijdgroep wordt bijgewerkt en de nieuwe speler wordt togevoegd. Er verandert niets aan de doorshuivers naar een hogere groep en de doorschuivers die uit een lagere groep aan deze groep zijn toegevoegd. Het voorkomen van een trio werkt hierbij dus niet meer.
 - Druk op '1b. Maak speelschema'. Alleen het wedstrijdschema voor deze groep wordt bijgewerkt. Alle andere wedstrijdgroepen en wedstrijdschema's zijn overanderd.
 - Exporteer het schema opnieuw en print alleen de pagina van deze groep.
 
-### Speler te laat aanwezig (speelt in hogere groep)
+#### Speler te laat aanwezig (speelt in hogere groep)
 - Meld de speler aanwezig in de linker tabel.
 - Druk op '1a. Maak wedstrijdgroep'. De getoonde wedstrijdgroep wordt bijgewerkt en de nieuwe speler wordt togevoegd. Er verandert niets aan de doorshuivers naar een hogere groep en de doorschuivers die uit een lagere groep aan deze groep zijn toegevoegd. Het voorkomen van een trio werkt hierbij dus niet meer.
 - Klik met de rechtermuisknop op de nieuw toegevoegde speler in de middelste kolom en kies 'Doorschuiven naar hogere groep'.
