@@ -1,18 +1,18 @@
 # Korte handleiding
 
-## Opstarten
+### Opstarten
 Bij het opstarten van het programma wordt er gekeken of er input gegevens beschikbaar zijn.
 * **status.json** Dit is een statusbestand dat automatisch door IJC_UI wordt gemaakt bij afsluiten
 * **uitslag.txt** Een export bestand van IJC_UI, of andere indelingsprogramma waarmee verder gewerkt kan worden
 
-## Datastructuur
+### Datastructuur
 De data is opgedeeld in 4 delen:
 + Groepen - Spelers zijn verdeeld over meerdere groepen die onderling een competitie spelen (linkerkolom in het hoofdscherm)
 + Wedstrijdgroepen - Op basis van aanwezigheid worden er wedstrijdgroepen samengesteld. Hierbij schuiven soms ook spelers door naar een hogere groep (middelste kolom in het hoofdscherm)
 + Wedstrijden - Voor iedere wedstrijdgroepen worden de wedstrijden voor een ronde opgesteld. Meestal worden er twee wedstrijden per speler per ronde gespeeld (rechterkolom in het hoofdscherm
 + Nieuwe groepen - Na het verwerken van de resultaten staan hierin de nieuwe groepsstanden
 
-## Workflow
+### Workflow
 - Begin met het systeem in automatische modus
 - Leg voor elke speler in elke groep de aanwezigheid vast. Dit kan door op het vinkje in de eerste kolom van de linkertabel te klikken. Door op de header van deze kolom te klikken, worden all spelers aanwezig of afwezig gemeld.
 - Het programma heeft nu automatisch alle wedstrijdgroepen en wedstrijden ingedeeld. 
@@ -25,7 +25,7 @@ De data is opgedeeld in 4 delen:
 - Als extern gespeekde wedstrijden mee spelen, kunnen de spelers die extern hebben gespeeld opgegeven worden na keuze voor '3b. Extern'. In dit scherm kan in ieder veld de naam (of 2 letter afkorting) van de betreffende spelers worden ingevuld.
 - Als alle uitslagen zijn ingevuld, kan de nieuwe stand berekend worden met '4. Update stand'. Er wordt een nieuwe stand gegenereerd en een aantal bestanden gegenereerd. De nieuwe stand wordt ook getoond in een popup scherm.
 
-## Afwijkingen
+### Afwijkingen
 Helaas loopt er wel eens wat anders. Hieronder is voor een aantal van deze situaties beschreven hoe te handelen. Zodra er éénmaal wedstrijdschema's zijn gemaakt, moet altijd de mode automatisch op UIT staan.
-### Speler te laat aanwezig
+#### Speler te laat aanwezig
 
