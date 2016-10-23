@@ -44,3 +44,6 @@ Helaas loopt er wel eens wat anders. Hieronder is voor een aantal van deze situa
 - Open voor de betreffende groep het speelschema beheerscherm '1c. Bewerk speelschema'
 - In dit scherm kunnen wedstrijden aangepast en toegevoegd worden. Er is een contectmenu onder de rechtermuisknop en het is mogelijk spelers te slepen vanuit de spelerlijst naar de wedstrijdlijsten.
 
+#### Speler toch niet aanwezig
+- Volg dezelfde stappen alsof een speler alsnog aanwezig is alleen dan met het afmelden van een speler.
+- Indien deze speler in een hogere groep speelt, kan deze verwijderd worden vanuit het contectmenu achter de spelernaam in de middelste tabel.
