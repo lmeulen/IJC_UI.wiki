@@ -20,3 +20,6 @@ De data is opgedeeld in 4 delen:
 - Met de knop 'Export' wordt er een Excel bestand gemaakt met daarin alle wedstrijden. Dit bestand wordt automatisch geopend in OpenOffice of Word. Deze kan geprint worden en per speellokaal verdeeld worden.
 - Aan het eind van de speelavond komen alle lijsten retour met de uitslagen
 - Uitslagen kunnen worden ingevuld na klikken op '3a. Uitslagen'
+- Uitslagen worden verkort ingevuld met een '1' voor wit wint, '0' voor zwart wint en '2' voor gelijkspel. Er wordt automatisch overgestapt naar de volgende wedstrijd na invullen uitslag. Door deze invoerwijze hoeft alleen de kolom met uitslagen van wit afgelezen te worden.
+- Indien één uitslag verkeerd is ingevuld, kan deze gecorrigeerd worden in de rechter tabel in de meest rechtse kolom. Hierin kan een nieuwe waarde worden ingevuld op de wijze zoals hierboven vermeld.
+- Als extern gespeekde wedstrijden mee spelen, kunnen de spelers die extern hebben gespeeld opgegeven worden na keuze voor '3b. Extern'. In dit scherm kan in ieder veld de naam (of 2 letter afkorting) van de betreffende spelers worden ingevuld.
