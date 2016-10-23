@@ -23,3 +23,9 @@ De data is opgedeeld in 4 delen:
 - Uitslagen worden verkort ingevuld met een '1' voor wit wint, '0' voor zwart wint en '2' voor gelijkspel. Er wordt automatisch overgestapt naar de volgende wedstrijd na invullen uitslag. Door deze invoerwijze hoeft alleen de kolom met uitslagen van wit afgelezen te worden.
 - Indien één uitslag verkeerd is ingevuld, kan deze gecorrigeerd worden in de rechter tabel in de meest rechtse kolom. Hierin kan een nieuwe waarde worden ingevuld op de wijze zoals hierboven vermeld.
 - Als extern gespeekde wedstrijden mee spelen, kunnen de spelers die extern hebben gespeeld opgegeven worden na keuze voor '3b. Extern'. In dit scherm kan in ieder veld de naam (of 2 letter afkorting) van de betreffende spelers worden ingevuld.
+- Als alle uitslagen zijn ingevuld, kan de nieuwe stand berekend worden met '4. Update stand'. Er wordt een nieuwe stand gegenereerd en een aantal bestanden gegenereerd. De nieuwe stand wordt ook getoond in een popup scherm.
+
+## Afwijkingen
+Helaas loopt er wel eens wat anders. Hieronder is voor een aantal van deze situaties beschreven hoe te handelen. Zodra er éénmaal wedstrijdschema's zijn gemaakt, moet altijd de mode automatisch op UIT staan.
+### Speler te laat aanwezig
+
