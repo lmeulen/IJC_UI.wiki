@@ -18,8 +18,8 @@ Groepen (A), Wedstrijdgroepen (B) en Wedstrijden (C)
 - Begin met het systeem in automatische modus
 - Leg voor elke speler in elke groep de aanwezigheid vast. Dit kan door op het vinkje in de eerste kolom van de linkertabel te klikken. Door op de header van deze kolom te klikken, worden all spelers aanwezig of afwezig gemeld.
 - Het programma heeft nu automatisch alle wedstrijdgroepen en wedstrijden ingedeeld. 
-- Zet automatisch uit (knop linksboven gelabeled met 'Automatisch'
-- Met de knop 'Export' wordt er een Excel bestand gemaakt met daarin alle wedstrijden. Dit bestand wordt automatisch geopend in OpenOffice of Word. Deze kan geprint worden en per speellokaal verdeeld worden.
+- Zet automatisch uit (knop linksboven gelabeled met 'Auto')
+- Met de knop 'Export' wordt er een Excel bestand gemaakt met daarin alle wedstrijden. Dit bestand wordt automatisch geopend in OpenOffice of Word. Deze kan geprint worden en per speellokaal verdeeld worden. Deze stap zet het systeem ook vanzelf op niet-automatisch!
 - Aan het eind van de speelavond komen alle lijsten retour met de uitslagen
 - Uitslagen kunnen worden ingevuld na klikken op '3a. Uitslagen'
 - Uitslagen worden verkort ingevuld met een '1' voor wit wint, '0' voor zwart wint en '2' voor gelijkspel. Er wordt automatisch overgestapt naar de volgende wedstrijd na invullen uitslag. Door deze invoerwijze hoeft alleen de kolom met uitslagen van wit afgelezen te worden.
