@@ -1,5 +1,5 @@
 # Korte handleiding
-![Hoofdscherm]( https://github.com/lmeulen/IJC_UI/blob/master/IJC_UI/Screenshots/Uitslag%20compleet.jpg )
+![Hoofdscherm]( https://github.com/lmeulen/IJC_UI/blob/master/IJC_UI/doc/Uitslag%20compleet.jpg )
 ### Opstarten
 Bij het opstarten van het programma wordt er gekeken of er input gegevens beschikbaar zijn.
 * **status.json** Dit is een statusbestand dat automatisch door IJC_UI wordt gemaakt bij afsluiten
@@ -11,7 +11,7 @@ De data is opgedeeld in 4 delen:
 + Wedstrijdgroepen - Op basis van aanwezigheid worden er wedstrijdgroepen samengesteld. Hierbij schuiven soms ook spelers door naar een hogere groep (middelste kolom in het hoofdscherm)
 + Wedstrijden - Voor iedere wedstrijdgroepen worden de wedstrijden voor een ronde opgesteld. Meestal worden er twee wedstrijden per speler per ronde gespeeld (rechterkolom in het hoofdscherm
 + Nieuwe groepen - Na het verwerken van de resultaten staan hierin de nieuwe groepsstanden
-![](https://github.com/lmeulen/IJC_UI/blob/master/IJC_UI/Screenshots/Start.jpg)
+![](https://github.com/lmeulen/IJC_UI/blob/master/IJC_UI/doc/Start.jpg)
 Groepen (A), Wedstrijdgroepen (B) en Wedstrijden (C)
 
 ### Workflow
