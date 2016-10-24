@@ -1,5 +1,5 @@
 # Korte handleiding
-![Hoofdscherm]( IJC_UI/IJC_UI/Screenshots/Uitslag compleet.jpg )
+![Hoofdscherm]( https://github.com/lmeulen/IJC_UI/blob/master/IJC_UI/Screenshots/Uitslag%20compleet.jpg )
 ### Opstarten
 Bij het opstarten van het programma wordt er gekeken of er input gegevens beschikbaar zijn.
 * **status.json** Dit is een statusbestand dat automatisch door IJC_UI wordt gemaakt bij afsluiten
