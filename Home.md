@@ -47,3 +47,8 @@ Helaas loopt er wel eens wat anders. Hieronder is voor een aantal van deze situa
 #### Speler toch niet aanwezig
 - Volg dezelfde stappen alsof een speler alsnog aanwezig is alleen dan met het afmelden van een speler.
 - Indien deze speler in een hogere groep speelt, kan deze verwijderd worden vanuit het contectmenu achter de spelernaam in de middelste tabel.
+
+#### Speler toch niet aanwezig, reglementair verloren
+- Indien te laat opgemerkt dat een speler niet aanwezig is, verliest hij regelementair biede wedstrijden. Zijn potentiele tegenstanders moeten deze winstpunten wel krijgen, aangezien zij niet de dupe mogen worden van de afwezigheid van een ander.
+- Vul de wedstrijden in als gewonnen door de wel aanwezige speler. Door resultaten nu te verwerken, krijgen zijn tegenstanders de winstpunten en verliest de afwezige speler.
+- Indien er een goede reden is, om de afwezig reglementair afwezig te melden, meld hem dan aanwezig in de linker tabel en laat de wedstrijden staan, gewonnen door de tegenstanders. Als nu de stand bijgewerkt wordt, krijgen zijn tegenstanders de winstpunten maar wordt de afwezige speler afwezig gemeld en krijgt hier de regelementaire punten voor indien dit zijn eerste afwezigheid in een periode betreft.
